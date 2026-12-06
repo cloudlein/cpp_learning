@@ -15,7 +15,5 @@ foreach(SRC_FILE ${ALL_SOURCES})
     string(REGEX REPLACE "^src/" "" REL_PATH "${REL_PATH}")
     string(REGEX REPLACE "\\.cpp$" "" TARGET_NAME "${REL_PATH}")
     string(REGEX REPLACE "[^a-zA-Z0-9_-]" "_" TARGET_NAME "${TARGET_NAME}")
-    add_executable(${TARGET_NAME} "${SRC_FILE}"
-            src/objects_and_variables.cpp
-            src/variable_assignment_and_initialization.cpp)
+    add_executable(${TARGET_NAME} "${SRC_FILE}")
 endforeach()
